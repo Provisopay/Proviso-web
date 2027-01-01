@@ -84,4 +84,4 @@ Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Report security problem
 
 ## License
 
-No license has been chosen yet (P-09 in the roadmap). Until then, all rights are reserved and outside contributions cannot be merged.
+[Apache-2.0](LICENSE).
