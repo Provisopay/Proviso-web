@@ -12,3 +12,9 @@ dist/
 next-env.d.ts
 *.tsbuildinfo
 coverage/
+build/
+target/
+*.wasm
+*.js.map
+.idea/
+.vscode/
