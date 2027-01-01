@@ -27,4 +27,4 @@ pnpm check
 
 ## License
 
-No license has been chosen yet (P-09). Do not accept outside contributions until it has.
+This project uses [Apache-2.0](LICENSE). Unless you say otherwise, contributions you submit are under the same license.
