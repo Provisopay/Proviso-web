@@ -1,0 +1,23 @@
+# Make "roadmap" a required check on main (P-10).
+name: roadmap
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  roadmap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check roadmap
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          CHANGED_FILES="$(git diff --name-only "$BASE_SHA"...HEAD)"
+          export CHANGED_FILES
+          python3 scripts/roadmap.py --pr

@@ -1,0 +1,10 @@
+# Replace @OWNER with the maintainer account or team (P-10).
+# Works only with branch protection that requires code owner review.
+/src/lib/tx/ @OWNER
+/src/lib/wallet/ @OWNER
+/.github/ @OWNER
+/AGENTS.md @OWNER
+/CLAUDE.md @OWNER
+/scripts/roadmap.py @OWNER
+/package.json @OWNER
+/pnpm-lock.yaml @OWNER
